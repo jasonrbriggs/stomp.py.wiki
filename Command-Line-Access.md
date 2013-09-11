@@ -9,6 +9,7 @@ Or with version 2.0.x:
 Then typing commands such as:
 
 > subscribe /queue/test
+>
 > send /queue/test hello world
 
 Type help for more information once you’re running the command-line interface.
