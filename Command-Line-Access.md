@@ -4,7 +4,7 @@ Stomp.py can be used from the command line by running:
 
 Or with version 2.0.x:
 
-> python stomp/cli.py localhost 61613
+> python stomp localhost 61613
 
 Then typing commands such as:
 
