@@ -1,10 +1,6 @@
-Stomp.py can be used from the command line by running:
+Assuming stomp.py is installed (using pip) in the site-packages directory (e.g. lib/python3.3/site-packages), hereby referred to as ${SITEPACKAGES}, then you can run the command line client as follows:
 
-> python stomp -H localhost -P 61613
-
-Or with version 2.0.x:
-
-> python stomp localhost 61613
+> python ${SITEPACKAGES}/stomp -H localhost -P 61613
 
 Then typing commands such as:
 
@@ -12,4 +8,10 @@ Then typing commands such as:
 >
 > send /queue/test hello world
 
-Type help for more information once you’re running the command-line interface.
+If you need to pass a username and password to the client:
+
+> python ${SITEPACKAGES}/stomp -H localhost -P 61613 -U admin -W password
+
+Type help for more information once you’re running the command-line interface, or run the following to see the list of startup arguments:
+
+> python ${SITEPACKAGES}/stomp --help
