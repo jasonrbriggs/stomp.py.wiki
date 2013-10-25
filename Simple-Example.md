@@ -1,4 +1,4 @@
-A simple example of using stomp.py (with Python3) is:
+A simple example of using stomp.py is:
 
 ```python
 import time
