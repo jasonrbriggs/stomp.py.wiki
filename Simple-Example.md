@@ -17,10 +17,16 @@ conn.set_listener('', MyListener())
 conn.start()
 conn.connect()
 
-conn.subscribe(destination='/queue/test', ack='auto')
+conn.subscribe(destination='/queue/test', id=1, ack='auto')
 
-conn.send(' '.join(sys.argv[1:]), destination='/queue/test')
+conn.send(body=' '.join(sys.argv[1:]), destination='/queue/test')
 
 time.sleep(2)
-conn.stop()
+conn.disconnect()
 ```
+
+Assuming you saved this code as "simple.py", you'd run as follows:
+
+> python simple.py hello world
+> received a message "this is a test"
+> Lost connection
