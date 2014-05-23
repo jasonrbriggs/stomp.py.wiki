@@ -28,5 +28,5 @@ conn.disconnect()
 Assuming you saved this code as "simple.py", you'd run as follows:
 
 > python simple.py hello world  
-> received a message "this is a test"  
+> received a message "hello world"  
 > Lost connection  
