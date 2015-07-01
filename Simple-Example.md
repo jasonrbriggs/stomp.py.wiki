@@ -6,7 +6,7 @@ import sys
 
 import stomp
 
-class MyListener(object):
+class MyListener(stomp.ConnectionListener):
     def on_error(self, headers, message):
         print('received an error %s' % message)
     def on_message(self, headers, message):
