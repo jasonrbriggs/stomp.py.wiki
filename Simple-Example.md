@@ -1,4 +1,4 @@
-A simple example of using stomp.py is:
+A simple example of using stomp.py (assuming running a broker like Apache Apollo on the local machine with the default stomp port - 61613) is:
 
 ```python
 import time
@@ -15,7 +15,7 @@ class MyListener(stomp.ConnectionListener):
 conn = stomp.Connection()
 conn.set_listener('', MyListener())
 conn.start()
-conn.connect()
+conn.connect('admin', 'password', wait=True)
 
 conn.subscribe(destination='/queue/test', id=1, ack='auto')
 
@@ -29,4 +29,4 @@ Assuming you saved this code as "simple.py", you'd run as follows:
 
 > $ python simple.py hello world  
 > received a message "hello world"  
-> Lost connection  
+>  
