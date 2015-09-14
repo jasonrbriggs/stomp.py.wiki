@@ -1,4 +1,4 @@
-A simple example of using stomp.py (assuming running a broker like Apache Apollo on the local machine with the default stomp port - 61613) is:
+A simple example of using stomp.py (assuming running a broker like [Apache Apollo](http://activemq.apache.org/apollo/) on the local machine with the default stomp port - 61613) is:
 
 ```python
 import time
