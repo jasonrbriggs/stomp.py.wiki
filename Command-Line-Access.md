@@ -1,6 +1,6 @@
 Assuming stomp.py is installed (using pip) in the site-packages directory (e.g. lib/python3.3/site-packages), hereby referred to as ${SITEPACKAGES}, then you can run the command line client as follows:
 
-> python ${SITEPACKAGES}/stomp -H localhost -P 61613
+> python -m stomp -H localhost -P 61613
 
 As of version 4.0.3, a stomp.py is also installed into the bin dir (at least on unix), so you can also run:
 
