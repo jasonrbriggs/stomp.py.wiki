@@ -14,11 +14,11 @@ After a successful connection, you can type commands such as:
 
 If you need to pass a username and password to the client:
 
-> python ${SITEPACKAGES}/stomp -H localhost -P 61613 -U admin -W password
+> python -m stomp -H localhost -P 61613 -U admin -W password
 
 Type help for more information once you’re running the command-line interface, or run the following to see the list of startup arguments:
 
-> python ${SITEPACKAGES}/stomp --help
+> python -m stomp --help
 
 or:
 
